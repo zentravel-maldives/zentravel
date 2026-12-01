@@ -298,6 +298,21 @@ footer small{display:block;margin-top:40px;color:#8c877d;line-height:1.8}
 }
 
 </style>
+<style id="hb-style">
+/* 메인(전체 리조트)으로 돌아가기 */
+.hb-l{display:flex;align-items:center;gap:16px;min-width:0}
+.hb-home{display:inline-flex;align-items:center;gap:6px;font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0;line-height:1;padding:7px 13px;border:1px solid currentColor;border-radius:99px;white-space:nowrap;opacity:.92;transition:background .3s,color .3s,opacity .3s}
+.hb-home:hover{opacity:1;background:rgba(255,255,255,.18)}
+.hb-home .hb-ar{font-size:14px;transition:transform .3s}
+.hb-home:hover .hb-ar{transform:translateX(-3px)}
+.hb-more{background:#16222a;color:#fff;text-align:center;padding:clamp(60px,8vw,100px) 6vw}
+.hb-more .k{font-family:"Pretendard",sans-serif;font-size:12.5px;letter-spacing:.3em;color:#9fc4cc}
+.hb-more h3{font-family:"Marcellus","Pretendard",serif;font-weight:400;font-size:clamp(32px,4.4vw,58px);line-height:1.1;margin:14px 0 10px;color:#fff}
+.hb-more p{font-family:"Pretendard",sans-serif;font-size:15px;color:#c3d0d4;margin:0 0 30px}
+.hb-more a{display:inline-flex;align-items:center;gap:10px;font-family:"Pretendard",sans-serif;font-size:15px;font-weight:700;color:#16222a;background:#fff;padding:15px 28px;border-radius:99px;text-decoration:none;transition:transform .3s,box-shadow .3s}
+.hb-more a:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media(max-width:600px){.hb-l{gap:10px}.hb-home{padding:6px 10px;font-size:12px}.hb-home .hb-t2{display:none}.hb-l .brand{letter-spacing:.12em;font-size:13px}.hb-l .brand small{display:none}}
+</style>
 </head>
 <body>
 
@@ -690,7 +705,7 @@ footer small{display:block;margin-top:40px;color:#8c877d;line-height:1.8}
 </script>
 <header class="hd" id="hd">
   <div class="wrap in">
-    <a href="#top" class="brand">ANGSANA VELAVARU<small>젠트래블 몰디브</small></a>
+    <div class="hb-l"><a href="/" class="hb-home" aria-label="전체 리조트 목록으로"><span class="hb-ar">←</span><span>전체</span><span class="hb-t2"> 리조트</span></a><a href="#top" class="brand">ANGSANA VELAVARU<small>젠트래블 몰디브</small></a></div>
     <nav class="nav"><a href="#resort">리조트</a><a href="#benefits">무료 혜택</a><a href="#mealplan">식사 플랜</a><a href="#villas">객실</a><a href="#dining">다이닝</a><a href="#activities">액티비티</a><a href="#gallery">갤러리</a><a href="#rates" class="rate">요금표</a><a href="#reviews">후기</a></nav>
     <button class="menu-btn" id="menuBtn">메뉴 ▾</button>
   </div>
@@ -1012,6 +1027,12 @@ footer small{display:block;margin-top:40px;color:#8c877d;line-height:1.8}
 </section>
 </main>
 
+<section class="hb-more">
+  <div class="k">MALDIVES COLLECTION</div>
+  <h3>Explore more Maldives</h3>
+  <p>스피드보트, 수상비행기 등 이동수단별로 다른 몰디브 리조트도 둘러보세요.</p>
+  <a href="/">전체 리조트 보기 <span>→</span></a>
+</section>
 <footer>
   <div class="wrap">
     <div class="brand">젠트래블</div>
