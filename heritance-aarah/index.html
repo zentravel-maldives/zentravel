@@ -300,17 +300,13 @@ footer small{display:block;margin-top:34px;font-size:12px;opacity:.6;font-weight
 <style id="hb-style">
 /* 메인(전체 리조트)으로 돌아가기 */
 .hb-l{display:flex;align-items:center;gap:16px;min-width:0}
-.hb-home{display:inline-flex;align-items:center;gap:6px;font-family:"Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0;line-height:1;padding:7px 13px;border:1px solid currentColor;border-radius:99px;white-space:nowrap;opacity:.92;transition:background .3s,color .3s,opacity .3s}
-.hb-home:hover{opacity:1;background:rgba(255,255,255,.18)}
-.hb-home .hb-ar{font-size:14px;transition:transform .3s}
-.hb-home:hover .hb-ar{transform:translateX(-3px)}
 .hb-more{background:#16222a;color:#fff;text-align:center;padding:clamp(60px,8vw,100px) 6vw}
 .hb-more .k{font-family:"Pretendard",sans-serif;font-size:12.5px;letter-spacing:.3em;color:#9fc4cc}
 .hb-more h3{font-family:"Marcellus","Pretendard",serif;font-weight:400;font-size:clamp(32px,4.4vw,58px);line-height:1.1;margin:14px 0 10px;color:#fff}
 .hb-more p{font-family:"Pretendard",sans-serif;font-size:15px;color:#c3d0d4;margin:0 0 30px}
 .hb-more a{display:inline-flex;align-items:center;gap:10px;font-family:"Pretendard",sans-serif;font-size:15px;font-weight:700;color:#16222a;background:#fff;padding:15px 28px;border-radius:99px;text-decoration:none;transition:transform .3s,box-shadow .3s}
 .hb-more a:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.25)}
-@media(max-width:600px){.hb-l{gap:10px}.hb-home{padding:6px 10px;font-size:12px}.hb-home .hb-t2{display:none}.hb-l .brand{letter-spacing:.12em;font-size:13px}.hb-l .brand small{display:none}}
+@media(max-width:600px){.hb-l{gap:10px}.hb-l .brand{letter-spacing:.12em;font-size:13px}.hb-l .brand small{display:none}}
 </style>
 <style id="hf-style">
 footer.hf{background:#f5f0e8;color:#1d1d1b;padding:70px 0 40px;font-family:"Montserrat","Pretendard",-apple-system,"Malgun Gothic",sans-serif}
@@ -341,7 +337,7 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
  "_help": "요금표 수정용 데이터입니다. 숫자(price4, priceExtra), 기간(periods), 프로모션 문구(promos)만 바꾸면 페이지에 반영됩니다. 프로모션이 없는 시즌은 promos를 [] 로 두세요. 객실 순서·이름은 모든 시즌에서 동일하게 유지하세요.",
  "currency": "USD",
  "unitNote": "1인당 리조트 입금가 · 항공권 제외",
- "condition": "2026년 11월 30일까지 예약 시 적용 요금",
+ "condition": "2027년 02월 28일까지 예약 시 적용 요금",
  "mealPlan": "PREMIUM ALL INCLUSIVE",
  "columns": {
   "room": "객실",
@@ -350,154 +346,6 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
   "capacity": "최대 인원"
  },
  "seasons": [
-  {
-   "id": "ps1",
-   "label": "11.01 – 12.20",
-   "tag": "",
-   "periods": [
-    "2026년 11월 01일 ~ 12월 20일"
-   ],
-   "promos": [
-    "2026년 11월 01일 ~ 2027년 04월 30일 투숙 시 : 무료 객실 업그레이드 제공 (비치빌라 → 오션빌라)"
-   ],
-   "rooms": [
-    {
-     "name": "Beach Villa",
-     "ko": "비치빌라",
-     "price4": 2806,
-     "priceExtra": 582,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Sunset Pool Beach Villa",
-     "ko": "선셋 풀비치 빌라",
-     "price4": 3110,
-     "priceExtra": 658,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Ocean Villa",
-     "ko": "오션빌라",
-     "price4": 2916,
-     "priceExtra": 609,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Ocean Suite",
-     "ko": "오션스윗",
-     "price4": 3558,
-     "priceExtra": 770,
-     "capacity": "2A"
-    }
-   ],
-   "mix": [
-    {
-     "name": "비치빌라 2박 + 오션빌라 2박",
-     "price4": 2862,
-     "capacity": "3A or 2A+2C",
-     "en": "Beach Villa 2N + Ocean Villa 2N"
-    },
-    {
-     "name": "선셋 풀 비치빌라 2박 + 오션빌라 2박",
-     "price4": 3014,
-     "capacity": "3A or 2A+2C",
-     "en": "Sunset Pool Beach Villa 2N + Ocean Villa 2N"
-    },
-    {
-     "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 3182,
-     "capacity": "2A",
-     "en": "Beach Villa 2N + Ocean Suite with Pool 2N"
-    },
-    {
-     "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 3236,
-     "capacity": "2A",
-     "en": "Ocean Villa 2N + Ocean Suite with Pool 2N"
-    },
-    {
-     "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 3334,
-     "capacity": "2A",
-     "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N"
-    }
-   ],
-   "condition": "2026년 11월 30일까지 예약 시 적용 요금"
-  },
-  {
-   "id": "ps2",
-   "label": "12.21 – 01.08 · 피크시즌",
-   "tag": "피크시즌",
-   "periods": [
-    "2026년 12월 21일 ~ 2027년 01월 08일"
-   ],
-   "promos": [
-    "2026년 11월 01일 ~ 2027년 04월 30일 투숙 시 : 무료 객실 업그레이드 제공 (비치빌라 → 오션빌라)"
-   ],
-   "rooms": [
-    {
-     "name": "Beach Villa",
-     "ko": "비치빌라",
-     "price4": 4194,
-     "priceExtra": 929,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Sunset Pool Beach Villa",
-     "ko": "선셋 풀비치 빌라",
-     "price4": 4574,
-     "priceExtra": 1024,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Ocean Villa",
-     "ko": "오션빌라",
-     "price4": 4330,
-     "priceExtra": 963,
-     "capacity": "3A or 2A+2C"
-    },
-    {
-     "name": "Ocean Suite",
-     "ko": "오션스윗",
-     "price4": 5630,
-     "priceExtra": 1288,
-     "capacity": "2A"
-    }
-   ],
-   "mix": [
-    {
-     "name": "비치빌라 2박 + 오션빌라 2박",
-     "price4": 4262,
-     "capacity": "3A or 2A+2C",
-     "en": "Beach Villa 2N + Ocean Villa 2N"
-    },
-    {
-     "name": "선셋 풀 비치빌라 2박 + 오션빌라 2박",
-     "price4": 4452,
-     "capacity": "3A or 2A+2C",
-     "en": "Sunset Pool Beach Villa 2N + Ocean Villa 2N"
-    },
-    {
-     "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 4912,
-     "capacity": "2A",
-     "en": "Beach Villa 2N + Ocean Suite with Pool 2N"
-    },
-    {
-     "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 4980,
-     "capacity": "2A",
-     "en": "Ocean Villa 2N + Ocean Suite with Pool 2N"
-    },
-    {
-     "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
-     "price4": 5102,
-     "capacity": "2A",
-     "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N"
-    }
-   ],
-   "condition": "2026년 11월 30일까지 예약 시 적용 요금"
-  },
   {
    "id": "s1",
    "label": "01.09 – 03.31",
@@ -512,29 +360,29 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "Beach Villa",
      "ko": "비치빌라",
-     "price4": 3172,
-     "priceExtra": 673,
+     "price4": 3366,
+     "priceExtra": 712,
      "capacity": "3A or 2A+2C"
     },
     {
      "name": "Sunset Pool Beach Villa",
      "ko": "선셋 풀비치 빌라",
-     "price4": 3502,
-     "priceExtra": 756,
+     "price4": 3942,
+     "priceExtra": 856,
      "capacity": "3A or 2A+2C"
     },
     {
      "name": "Ocean Villa",
      "ko": "오션빌라",
-     "price4": 3282,
-     "priceExtra": 701,
+     "price4": 3484,
+     "priceExtra": 741,
      "capacity": "3A or 2A+2C"
     },
     {
      "name": "Ocean Suite",
      "ko": "오션스윗",
-     "price4": 3902,
-     "priceExtra": 856,
+     "price4": 3616,
+     "priceExtra": 784,
      "capacity": "2A"
     }
    ],
@@ -542,35 +390,35 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "비치빌라 2박 + 오션빌라 2박",
      "en": "Beach Villa 2N + Ocean Villa 2N",
-     "price4": 3226,
+     "price4": 3426,
      "capacity": "3A or 2A+2C"
     },
     {
      "name": "선셋 풀 비치빌라 2박 + 오션빌라 2박",
      "en": "Sunset Pool Beach Villa 2N + Ocean Villa 2N",
-     "price4": 3392,
+     "price4": 3714,
      "capacity": "3A or 2A+2C"
     },
     {
      "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3536,
+     "price4": 3472,
      "capacity": "2A"
     },
     {
      "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Ocean Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3592,
+     "price4": 3530,
      "capacity": "2A"
     },
     {
      "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3702,
+     "price4": 3798,
      "capacity": "2A"
     }
    ],
-   "condition": "2027년 01월 31일까지 예약 시 적용 요금"
+   "condition": "2027년 02월 28일까지 예약 시 적용 요금"
   },
   {
    "id": "s2",
@@ -586,8 +434,8 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "Beach Villa",
      "ko": "비치빌라",
-     "price4": 2938,
-     "priceExtra": 615,
+     "price4": 2762,
+     "priceExtra": 571,
      "capacity": "3A or 2A+2C"
     },
     {
@@ -607,8 +455,8 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "Ocean Suite",
      "ko": "오션스윗",
-     "price4": 3770,
-     "priceExtra": 823,
+     "price4": 3496,
+     "priceExtra": 754,
      "capacity": "2A"
     }
    ],
@@ -628,23 +476,23 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3354,
+     "price4": 3130,
      "capacity": "2A"
     },
     {
      "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Ocean Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3418,
+     "price4": 3282,
      "capacity": "2A"
     },
     {
      "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3488,
+     "price4": 3352,
      "capacity": "2A"
     }
    ],
-   "condition": "2027년 01월 31일까지 예약 시 적용 요금"
+   "condition": "2027년 02월 28일까지 예약 시 적용 요금"
   },
   {
    "id": "s3",
@@ -717,7 +565,7 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
      "capacity": "2A"
     }
    ],
-   "condition": "2027년 01월 31일까지 예약 시 적용 요금"
+   "condition": "2027년 02월 28일까지 예약 시 적용 요금"
   },
   {
    "id": "s4",
@@ -753,8 +601,8 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "Ocean Suite",
      "ko": "오션스윗",
-     "price4": 3646,
-     "priceExtra": 802,
+     "price4": 3370,
+     "priceExtra": 723,
      "capacity": "2A"
     }
    ],
@@ -774,23 +622,95 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
     {
      "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3122,
+     "price4": 3004,
      "capacity": "2A"
     },
     {
      "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Ocean Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3182,
+     "price4": 3064,
      "capacity": "2A"
     },
     {
      "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
      "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N",
-     "price4": 3274,
+     "price4": 3156,
      "capacity": "2A"
     }
    ],
-   "condition": "2027년 01월 31일까지 예약 시 적용 요금"
+   "condition": "2027년 02월 28일까지 예약 시 적용 요금"
+  },
+  {
+   "id": "s5",
+   "label": "11.01 – 12.20",
+   "tag": "",
+   "periods": [
+    "2027년 11월 01일 ~ 12월 20일"
+   ],
+   "promos": [],
+   "rooms": [
+    {
+     "name": "Beach Villa",
+     "ko": "비치빌라",
+     "price4": 2962,
+     "priceExtra": 621,
+     "capacity": "3A or 2A+2C"
+    },
+    {
+     "name": "Sunset Pool Beach Villa",
+     "ko": "선셋 풀비치 빌라",
+     "price4": 3234,
+     "priceExtra": 689,
+     "capacity": "3A or 2A+2C"
+    },
+    {
+     "name": "Ocean Villa",
+     "ko": "오션빌라",
+     "price4": 3030,
+     "priceExtra": 638,
+     "capacity": "3A or 2A+2C"
+    },
+    {
+     "name": "Ocean Suite",
+     "ko": "오션스윗",
+     "price4": 3704,
+     "priceExtra": 806,
+     "capacity": "2A"
+    }
+   ],
+   "mix": [
+    {
+     "name": "비치빌라 2박 + 오션빌라 2박",
+     "en": "Beach Villa 2N + Ocean Villa 2N",
+     "price4": 2996,
+     "capacity": "3A or 2A+2C"
+    },
+    {
+     "name": "선셋 풀 비치빌라 2박 + 오션빌라 2박",
+     "en": "Sunset Pool Beach Villa 2N + Ocean Villa 2N",
+     "price4": 3132,
+     "capacity": "3A or 2A+2C"
+    },
+    {
+     "name": "비치빌라 2박 + 오션스윗 위드풀 2박",
+     "en": "Beach Villa 2N + Ocean Suite with Pool 2N",
+     "price4": 3334,
+     "capacity": "2A"
+    },
+    {
+     "name": "오션빌라 2박 + 오션스윗 위드풀 2박",
+     "en": "Ocean Villa 2N + Ocean Suite with Pool 2N",
+     "price4": 3368,
+     "capacity": "2A"
+    },
+    {
+     "name": "선셋 풀 비치빌라 2박 + 오션스윗 위드풀 2박",
+     "en": "Sunset Pool Beach Villa 2N + Ocean Suite with Pool 2N",
+     "price4": 3470,
+     "capacity": "2A"
+    }
+   ],
+   "condition": "2027년 02월 28일까지 예약 시 적용 요금"
   }
  ],
  "notes": {
@@ -849,7 +769,7 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
 
 <header class="hd" id="hd">
   <div class="wrap in">
-    <div class="hb-l"><a href="/" class="hb-home" aria-label="전체 리조트 목록으로"><span class="hb-ar">←</span><span>전체</span><span class="hb-t2"> 리조트</span></a><a href="#top" class="brand">StayON<small>Maldives</small></a></div>
+    <div class="hb-l"><a href="#top" class="brand">StayON<small>Maldives</small></a></div>
     <nav class="nav" aria-label="메뉴">
       <a href="#rates">요금표</a><a href="#view">전경</a><a href="#rooms">객실</a><a href="#dining">레스토랑</a><a href="#facilities">부대시설 및 액티비티</a>
     </nav>
