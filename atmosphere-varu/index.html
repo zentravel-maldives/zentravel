@@ -303,6 +303,11 @@ footer small{display:block;margin-top:34px;font-size:12px;opacity:.6;font-weight
 .pv-thumbs button.on{opacity:1;outline:3px solid var(--sea);outline-offset:-3px}
 @media(max-width:700px){.pv-arr{width:42px;height:42px;font-size:26px}.pv-main{aspect-ratio:4/3}.pv-thumbs{gap:5px}}
 @media(prefers-reduced-motion:reduce){.pv-s img{animation:none}}
+.vplan-box{margin-top:56px;padding:40px 40px 28px;background:rgba(15,127,142,.05);border-top:2px solid var(--sea)}
+.vplan-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px}
+.vplan-grid h5{font-size:16px;font-weight:700;margin:22px 0 4px;color:var(--ink)}
+.vplan-grid .bul li{font-size:14.5px}
+@media(max-width:820px){.vplan-grid{grid-template-columns:1fr}.vplan-box{padding:28px 20px 20px}}
 /* VARU 추가 */
 .fam div b small{font-size:13px;font-weight:600;margin-left:4px}
 .fam div em{display:block;font-style:normal;font-weight:300;font-size:13px;color:var(--ink-2);margin-top:2px}
@@ -710,9 +715,7 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
  "notes": {
   "included": [
    "리조트 숙박, 왕복 스피드보트 약 40분 (공항 → 리조트 → 공항)",
-   "전 일정 The VARU Plan™ 프리미엄 올인클루시브 (체크아웃 당일 오전 11시까지)",
-   "스노클링 장비, 무동력 수상 스포츠, 스노클링 익스커션",
-   "4박 이상 투숙 시: 선셋 피싱 1회, 선셋 크루즈 또는 스타게이징 크루즈 중 택 1, 45분 스파 트리트먼트 (성인)"
+   "전 일정 The VARU Plan™ 프리미엄 올인클루시브 (체크아웃 당일 오전 11시까지) — 상세 내용은 아래 참고"
   ],
   "excluded": [
    "기타 선택관광 및 개인경비, 여행자 보험"
@@ -722,7 +725,6 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
    "룸믹스 예약의 경우, 객실 순서는 체크인 시 객실 상황에 따라 변동될 수 있습니다.",
    "허니문 특전 · 익스커션 등 포함사항은 현지 사정에 따라 변동되거나 제공되지 않을 수 있습니다.",
    "현지 상황에 따라 레스토랑이 운영되지 않을 경우, 리조트의 대안 내용으로 변동될 수 있습니다.",
-   "취소 규정: 도착일 36일 전 리조트 입금가의 100% 취소 수수료가 부과됩니다.",
    "수상활동(스노클링 포함) 시에는 라이프 자켓 및 안전장비를 착용해야 하며, 미준수 시 발생하는 모든 책임은 본인에게 있습니다."
   ]
  },
@@ -732,6 +734,85 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
    "로맨틱 버블 배스 & 침대 장식 1회 (도착 시간에 따라 첫째 날 또는 둘째 날 저녁)",
    "로맨틱 비치 디너 1회",
    "허니문 케이크 · 허니문 기념품"
+  ]
+ },
+ "varuPlan": {
+  "title": "THE VARU PLAN™ · 프리미엄 올인클루시브 상세",
+  "groups": [
+   {
+    "t": "1. Arrival & Departure",
+    "items": [
+     "벨라나 국제공항 ↔ 리조트 왕복 스피드보트 무료 (북서쪽 약 40분)",
+     "리조트 도착 시 몰디브 전통 춤 '보두베루(Boduberu)'로 환영",
+     "웰컴 드링크로 로제 샴페인 제공"
+    ]
+   },
+   {
+    "t": "2. Dining · 메인 레스토랑 & 바",
+    "items": [
+     "LIME & CHILI — 조·중·석식 제공. 아시안, 유러피언, 몰디비언 플래터, 라이브 쿠킹, 피자·아이스크림 스테이션, 그릴, 디저트 등 올데이 다이닝 뷔페",
+     "운영시간: 조식 매일 07:00–10:00 / 브런치 화요일 12:00–15:00 / 중식 매일 12:30–14:30 / 석식 매일 19:00–22:00 (수요일 아시안 테마 나이트)",
+     "매주 금요일 '스페셜 인디언오션 갈라디너' — 무제한 칵테일·주류와 라이브 공연, 몰디브 전통 춤 공연 (해당일 저녁 다른 레스토랑은 운영하지 않음)",
+     "BAY ROUGE (메인 풀 바) — 선셋 전망. 프리미엄 스피릿, 맥주, 와인, 칵테일, 목테일, 시그니처 드링크, 커피 & 티 · 풀 07:00–19:00 / 바 10:00–01:00 / 가벼운 스낵 16:00–18:00"
+    ]
+   },
+   {
+    "t": "2-1. Specialty Fine Dining (사전 예약 필수)",
+    "items": [
+     "숙박 기간에 따라 이용: 3박 1회 · 4~5박 2회 · 6~7박 3회 · 8~10박 4회",
+     "KAAGE — 몰디브 전통 가옥 스타일, 몰디브 전통 요리 · 중식 주 3회 12:30–14:30 / 석식 주 6회 19:00–22:00",
+     "NU 레스토랑 & 선셋 루프탑 바 — 지중해식 시푸드 수상 레스토랑, 프렌치·이탈리안·지중해 요리 3코스 (해산물 수프, 먹물 파파르델레, 라군 크랩 리조또 등) · 레스토랑 중식 주 3회 12:30–14:30 / 석식 주 6회 19:00–22:00 · 바 주 3회 12:00–14:30 / 주 6회 18:00–22:00",
+     "CHARCOAL (비치 그릴) — 알라카르트 그릴. 등심·꽃등심 스테이크, 버번 등갈비, 케밥 플래터, 샐러드, 애피타이저 · 석식 주 6회 19:00–22:00"
+    ]
+   },
+   {
+    "t": "3. Beverages",
+    "items": [
+     "Bay Rouge, Lime & Chili, Charcoal, Nu, Kaage에서 프리미엄 브랜드 스피릿·와인·맥주",
+     "바루 플랜 메뉴: 무제한 칵테일과 시그니처 드링크, 목테일, 제철 과일 주스, 미네랄 워터, 다양한 티 & 커피",
+     "40여 종 이상의 와인"
+    ]
+   },
+   {
+    "t": "4. 스노클링 & 워터스포츠",
+    "items": [
+     "무동력 해양 스포츠 (스탠드업 패들, 카누, 워터바이크 등)",
+     "스노클링 장비 제공, 매일 2회 스노클링 셔틀",
+     "첫 두 번의 레귤러 다이빙 20% 할인"
+    ]
+   },
+   {
+    "t": "5. 익스커션 (4박 이상 · 날씨에 따라 불가할 수 있음)",
+    "items": [
+     "선셋 피싱 1회",
+     "선셋 크루즈 또는 스타게이징 크루즈 중 택 1"
+    ]
+   },
+   {
+    "t": "6. 인빌라 미니바",
+    "items": [
+     "하루 한 번 리필 (와인, 맥주, 소프트 드링크, 스낵)"
+    ]
+   },
+   {
+    "t": "7. 스파 트리트먼트 (45분)",
+    "items": [
+     "4~7박 1회 · 8~11박 2회 · 12~15박 3회 · 16~19박 4회"
+    ]
+   }
+  ],
+  "note": "레스토랑 및 바의 운영시간과 요일은 변경될 수 있습니다."
+ },
+ "majlis": {
+  "title": "MAJLIS SUITE 투숙객 특별 서비스 · 최소 4박 이상",
+  "items": [
+   "빌라 내에서 직접 체크인",
+   "카나페와 함께 웰컴 샴페인 1병",
+   "매일 신선한 과일 바구니",
+   "'VARU PLAN BEVERAGE MENU' 중 선호하는 알코올 브랜드 2병",
+   "'VARU PLAN WINE MENU' 중 와인 2병 (화이트 1병 & 레드 1병, 매일 리필)",
+   "버틀러 서비스",
+   "얼리 모닝 커피·티와 머핀 서비스 (오전 8시까지)"
   ]
  }
 }
@@ -1137,7 +1218,9 @@ footer.hf .hf-credit{font-size:12.5px;letter-spacing:.08em;color:#b8955a;white-s
       h+='</tbody></table></div>';
       if(d.extraGuests&&d.extraGuests.length){h+='<div class="sub-t">추가 인원 요금 · 1인 기준</div><div class="fam fam3">'+d.extraGuests.map(function(g){return '<div><span>'+esc(g.label)+'</span>'+(g.text?'<b style="font-size:17px">'+esc(g.text)+'</b>':'<b>'+fmt(g.four)+'<small>4박</small></b><em>1박 추가 '+fmt(g.extra)+'</em>')+'</div>'}).join('')+'</div>'}
       h+='<div class="cols2" style="margin-top:56px"><div><div class="sub-t">포함 사항</div>'+list(d.notes.included)+'<div class="sub-t">불포함 사항</div>'+list(d.notes.excluded)+'</div><div><div class="sub-t">요금 안내</div>'+list(d.notes.guide)+'</div></div>';
+      if(d.varuPlan){h+='<div class="vplan-box"><div class="sub-t" style="margin-top:0">'+esc(d.varuPlan.title)+'</div><div class="vplan-grid">'+d.varuPlan.groups.map(function(g){return '<div><h5>'+esc(g.t)+'</h5>'+list(g.items)+'</div>'}).join('')+'</div>'+(d.varuPlan.note?'<p class="note">※ '+esc(d.varuPlan.note)+'</p>':'')+'</div>'}
       if(d.honeymoon){h+='<div class="sub-t">허니문 특전 · '+esc(d.honeymoon.condition)+'</div>'+list(d.honeymoon.items)}
+      if(d.majlis){h+='<div class="sub-t">'+esc(d.majlis.title)+'</div>'+list(d.majlis.items)}
       app.innerHTML=h;
       [].forEach.call(app.querySelectorAll('.tabs button'),function(b){b.onclick=function(){cur=+b.dataset.i;render()}});
     }
